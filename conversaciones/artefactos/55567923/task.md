@@ -1,0 +1,5 @@
+- [x] Copiar imagen de mockup a `imagenes/cover_banksy.jpg`
+- [x] Crear archivo de portada `contenido/introduccion/portada.typ` con título estilo graffiti
+- [x] Crear archivo de prólogo `contenido/introduccion/prologo.typ` con texto pulido
+- [x] Modificar `libro.typ` para incluir portada y prólogo
+- [x] Compilar y verificar diseño de la portada y prólogo

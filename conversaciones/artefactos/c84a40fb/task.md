@@ -1,0 +1,63 @@
+- `[x]` Añadir reglas de guionización para la página 9 (direcciones, proyectando, cardinales, Madeleine, Royale, Borbón, Tullerías, Elíseos, Triunfo, Concordia) en [guionacion.typ](file:///Volumes/MisAppsV/proyecto_libro_paris/templates/guionacion.typ)
+- `[x]` Maquetar la Página 9 en [paris_magico.typ](file:///Volumes/MisAppsV/proyecto_libro_paris/contenido/introduccion/paris_magico.typ)
+- `[x]` Compilar `libro.typ` a PDF
+- `[x]` Renderizar PDF a PNG y comprobar la maquetación de la Página 9
+- `[x]` Verificar visualmente que no haya saltos de página accidentales y el documento tenga exactamente 9 páginas
+- `[x]` Actualizar [walkthrough.md](file:///Users/jesusconde/.gemini/antigravity/brain/c84a40fb-5426-4a8e-8282-1af0db9b7a6e/walkthrough.md) con la página 9
+- `[x]` Integrar la imagen de Google Earth en la Página 1:
+  - `[x]` Recortar la imagen original `media__1779427761205.jpg` preservando todos los marcadores clave (La Madeleine, Campos Elíseos, Plaza de la Concordia, Tullerías, Louvre, Palacio Borbón)
+  - `[x]` Añadir padding inferior de 15px en `eje_concorde.jpg` para compensar el solapamiento negativo (`v(-6pt)`) del pie de foto en Typst
+  - `[x]` Ajustar la altura del placeholder de la columna derecha de la Página 1 de 11.2cm a 9cm para corregir el desbordamiento de página (de 10 páginas de vuelta a 9 páginas)
+  - `[x]` Compilar y comprobar visualmente que todos los marcadores son visibles y la estructura general es correcta
+- `[x]` Integrar la imagen del Obelisco de Luxor en la Página 1:
+  - `[x]` Copiar la imagen a `imagenes/obelisco_luxor.jpg`
+  - `[x]` Recortar cielo innecesario (40px arriba) y elementos urbanos distractores como el cono de tráfico (64px abajo) para mejorar el encuadre y acortar la imagen
+  - `[x]` Reemplazar el placeholder por la imagen real con pie de foto en `paris_magico.typ`
+  - `[x]` Compilar y verificar que el documento mantiene exactamente 9 páginas físicas y no desborda la cita
+- `[x]` Integrar la imagen del Mapa de Distritos en la Página 2:
+  - `[x]` Copiar la nueva imagen `media__1779428847285.png` como `imagenes/mapa_distritos.png`
+  - `[x]` Compactar de forma precisa los espaciados verticales de la Página 2 en `paris_magico.typ` para alojar la imagen al 100% de su tamaño sin necesidad de recortarla
+  - `[x]` Compilar y verificar que el PDF resultante tiene exactamente 9 páginas físicas sin desbordamientos
+  - `[x]` Asegurar que los cuatro distritos centrales (1, 2, 3 y 4 de París Centro) no sufren ningún recorte ni pérdida de etiquetas o delimitaciones
+- `[x]` Integrar la imagen del París Medieval en la Página 3:
+  - `[x]` Copiar y procesar la imagen `media__1779429761073.jpg` a `imagenes/paris_medieval.jpg`
+  - `[x]` Recortar con precisión los cuatro bordes blancos externos (35px izquierda, 48px arriba, 35px derecha, 59px abajo) para eliminar márgenes vacíos y textos editoriales antiguos, centrando el grabado
+  - `[x]` Reemplazar el placeholder de la Página 3 por la imagen real con pie de foto en `paris_magico.typ`
+  - `[x]` Compilar y verificar que el PDF se mantiene en exactamente 9 páginas sin desbordar el contenido a la Página 4
+- `[x]` Integrar la imagen de la Muralla de Felipe Augusto en la Página 3:
+  - `[x]` Copiar y procesar la imagen `media__1779430853732.jpg` a `imagenes/muralla_felipe_augusto.jpg`
+  - `[x]` Recortar la leyenda redundante de la esquina inferior derecha (cortando a y=472) para conservar la limpieza visual
+  - `[x]` Reemplazar el placeholder de la muralla por la imagen real con un pie de foto editorial en `paris_magico.typ`
+  - `[x]` Compilar y verificar que el PDF se mantiene en exactamente 9 páginas sin desbordamientos
+- `[x]` Integrar la imagen de las Reformas de Haussmann en la Página 4:
+  - `[x]` Copiar y procesar la imagen `media__1779431394114.jpg` a `imagenes/reformas_haussmann.jpg`
+  - `[x]` Recortar la parte superior de la imagen (y in [0, 415]) que corresponde al plano histórico de los tres sistemas haussmannianos, omitiendo el esquema moderno de la parte inferior
+  - `[x]` Reemplazar el placeholder de Haussmann por la imagen real con un pie de foto explicativo en `paris_magico.typ`
+  - `[x]` Compilar y verificar que el PDF mantiene exactamente 9 páginas físicas sin desbordamientos
+- `[x]` Integrar el mapa de distritos con espiral en la Página 5:
+  - `[x]` Crear el script en Python `draw_spiral.py` para calcular el spline de Catmull-Rom centripetado y dibujar la espiral dorada sobre el mapa de los 20 distritos
+  - `[x]` Ejecutar el script `draw_spiral.py` para generar la imagen final `espiral_escargot.jpg` en la carpeta del proyecto
+  - `[x]` Reemplazar el placeholder de la Página 5 por la imagen de la espiral en `paris_magico.typ`
+  - `[x]` Compilar `libro.typ` a PDF
+  - `[x]` Renderizar y verificar la maquetación de la Página 5, comprobando que la curva de la espiral pase correctamente por los números y que el documento mantenga exactamente 9 páginas
+  - `[x]` Actualizar `walkthrough.md` con los resultados de la Página 5 y los detalles del trazado de la espiral
+- `[x]` Cambiar el color de la espiral en el mapa de distritos a negro por petición del usuario (Página 5):
+  - `[x]` Cambiar el color de trazado en `draw_spiral.py` a negro translúcido `(0, 0, 0, 210)`
+  - `[x]` Ejecutar `draw_spiral.py` para regenerar la imagen `espiral_escargot.jpg`
+  - `[x]` Compilar `libro.typ` y verificar que el PDF resultante mantenga la extensión de exactamente 9 páginas
+  - `[x]` Renderizar las páginas del PDF como imágenes PNG para realizar la comprobación de calidad visual
+  - `[x]` Actualizar `walkthrough.md` documentando el cambio a la espiral negra
+- `[x]` Integrar la imagen de la Proporción Áurea en la Página 6:
+  - `[x]` Copiar la imagen real `media__1779433156560.jpg` como `imagenes/proporcion_aurea.jpg`
+  - `[x]` Reemplazar el placeholder de la Página 6 por la imagen real mediante `#estilos.imagen-con-pie` en `paris_magico.typ`
+  - `[x]` Adaptar el pie de foto para hacer referencia a la portada del libro de Gary B. Meisner y la concha de nautilo
+  - `[x]` Compilar y verificar que el PDF sigue manteniendo exactamente 9 páginas físicas y no sufre desbordamientos
+  - `[x]` Renderizar las páginas como PNG y verificar la calidad de la Página 6
+  - `[x]` Actualizar `walkthrough.md` con la integración de la Página 6
+- `[x]` Integrar la imagen de la librería judía en la Página 7:
+  - `[x]` Copiar la imagen real `media__1779434584987.jpg` como `imagenes/libreria_judia_marais.jpg`
+  - `[x]` Reemplazar el primer placeholder de la Página 7 por la imagen real mediante `#estilos.imagen-con-pie` en `paris_magico.typ`
+  - `[x]` Adaptar el pie de foto de la imagen al multiculturalismo de Le Marais y a la continuidad de la ciudad
+  - `[x]` Compilar y verificar que el PDF sigue manteniendo exactamente 9 páginas físicas y no sufre desbordamientos
+  - `[x]` Renderizar las páginas como PNG y verificar la calidad de la Página 7
+  - `[x]` Actualizar `walkthrough.md` con la integración de la Página 7

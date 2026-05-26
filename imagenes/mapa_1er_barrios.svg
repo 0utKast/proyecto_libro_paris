@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="100%" height="100%">
+  <rect width="600" height="420" fill="#F9F6F0" rx="4" filter="drop-shadow(0px 2px 4px rgba(0,0,0,0.05))"/>
+  <rect x="5" y="5" width="590" height="410" fill="none" stroke="#FDB813" stroke-width="1.5"/>
+  <text x="30" y="40" font-family="Optima, sans-serif" font-weight="bold" font-size="14" fill="#2B4C5E" letter-spacing="2">BARRIOS DEL 1er ARRONDISSEMENT</text>
+  <text x="30" y="55" font-family="Optima, sans-serif" font-size="9" fill="#1C1C1C" opacity="0.6">División administrativa oficial en cuatro quartiers</text>
+  <!-- Seine River -->
+  <polygon points="139.60,252.59 189.60,237.59 189.83,237.73 207.18,247.93 211.41,250.21 212.00,250.53 212.70,250.90 212.76,250.94 256.27,268.18 309.91,285.08 309.91,285.08 323.50,289.36 364.37,323.62 364.60,323.82 365.99,324.99 371.05,233.83 371.47,329.60 387.16,350.26 397.96,364.43 399.73,366.32 400.49,367.07 416.60,256.24 416.63,256.26 425.65,385.00 425.66,384.98 425.66,384.98 428.45,262.09 444.16,357.93 444.63,357.12 445.70,354.86 445.70,354.84 447.57,351.11 457.69,326.40 460.36,319.76 461.32,318.22 463.22,316.36 463.23,316.35 464.89,315.22 468.07,313.09 468.07,313.08 468.74,312.27 477.45,286.15 478.07,287.01 478.24,286.54 528.24,311.54 528.24,390.00 35.00,390.00" fill="#D6E4F0" stroke="#B0C8DF" stroke-width="1.5" />
+  <text x="17919.92" y="319.96" font-family="Optima, sans-serif" font-size="9" font-style="italic" fill="#2B4C5E" text-anchor="middle" transform="rotate(-5, 17919.92321881728, 319.96306628989976)">RÍO SENA</text>
+  <path d=" M 425.66,384.98 L 425.65,385.00 L 400.49,367.07 L 399.73,366.32 L 397.96,364.43 L 387.16,350.26 L 371.47,329.60 L 365.99,324.99 L 364.60,323.82 L 364.37,323.62 L 323.50,289.36 L 309.91,285.08 L 309.91,285.08 L 256.27,268.18 L 212.76,250.94 L 212.70,250.90 L 212.00,250.53 L 211.41,250.21 L 207.18,247.93 L 189.83,237.73 L 189.60,237.59 L 171.57,228.59 L 157.57,221.26 L 157.57,221.26 L 145.65,215.99 L 145.03,215.72 L 144.94,215.67 L 137.76,212.28 L 82.75,186.72 L 82.19,186.45 L 87.80,175.52 L 88.36,174.44 L 89.45,172.31 L 89.54,172.13 L 91.91,167.51 L 104.75,142.49 L 105.93,140.08 L 117.33,117.71 L 119.05,114.33 L 120.87,110.73 L 120.91,110.65 L 135.80,117.93 L 174.32,136.94 L 233.71,165.89 L 244.33,171.12 L 290.60,193.80 L 331.75,214.09 L 331.75,214.09 L 346.36,221.27 L 371.05,233.83 L 416.60,256.24 L 416.63,256.26 L 428.45,262.09 L 477.45,286.15 L 478.24,286.54 L 478.07,287.01 L 468.74,312.27 L 468.07,313.08 L 468.07,313.09 L 464.89,315.22 L 463.23,316.35 L 463.22,316.36 L 461.32,318.22 L 460.36,319.76 L 457.69,326.40 L 447.57,351.11 L 445.70,354.84 L 445.70,354.86 L 444.63,357.12 L 444.16,357.93 L 425.66,384.98 Z" fill="#E4ECF0" stroke="#9CB0B8" stroke-width="1.2" />
+  <path d=" M 494.86,241.15 L 478.24,286.54 L 477.45,286.15 L 428.45,262.09 L 416.63,256.26 L 416.60,256.24 L 371.05,233.83 L 346.36,221.27 L 351.32,206.78 L 347.24,204.95 L 352.94,184.26 L 355.72,175.84 L 357.29,171.06 L 362.93,155.25 L 375.20,129.13 L 375.54,128.42 L 375.54,128.40 L 375.89,127.62 L 376.14,127.12 L 376.15,127.12 L 376.53,127.25 L 377.46,127.59 L 377.49,127.60 L 433.03,147.84 L 455.85,156.18 L 455.86,156.18 L 517.81,178.77 L 517.79,178.83 L 507.16,207.67 L 506.31,209.95 L 496.13,237.69 L 494.86,241.15 Z" fill="#EDF2E5" stroke="#9CB0B8" stroke-width="1.2" />
+  <path d=" M 351.32,206.78 L 346.36,221.27 L 331.75,214.09 L 331.75,214.09 L 290.60,193.80 L 244.33,171.12 L 233.71,165.89 L 242.28,145.56 L 249.46,128.60 L 249.48,128.56 L 258.14,108.93 L 261.05,103.45 L 267.32,88.30 L 267.37,88.18 L 299.17,99.63 L 299.18,99.63 L 320.96,107.29 L 374.78,126.62 L 376.15,127.12 L 376.14,127.12 L 375.89,127.62 L 375.54,128.40 L 375.54,128.42 L 375.20,129.13 L 362.93,155.25 L 357.29,171.06 L 355.72,175.84 L 352.94,184.26 L 347.24,204.95 L 351.32,206.78 Z" fill="#F5EEE6" stroke="#9CB0B8" stroke-width="1.2" />
+  <path d=" M 242.28,145.56 L 233.71,165.89 L 174.32,136.94 L 135.80,117.93 L 120.91,110.65 L 120.34,110.36 L 135.58,78.99 L 135.60,78.96 L 136.86,76.27 L 142.04,64.62 L 146.22,55.21 L 143.90,45.58 L 144.71,45.38 L 145.30,45.23 L 148.36,44.45 L 148.94,44.31 L 151.55,43.64 L 153.72,43.08 L 153.79,43.07 L 184.95,35.00 L 185.19,35.25 L 185.19,35.25 L 213.58,66.18 L 218.53,69.67 L 223.60,73.28 L 239.10,78.51 L 239.11,78.51 L 267.37,88.18 L 267.32,88.30 L 261.05,103.45 L 258.14,108.93 L 249.48,128.56 L 249.46,128.60 L 242.28,145.56 Z" fill="#F2E6EB" stroke="#9CB0B8" stroke-width="1.2" />
+  <rect x="234.75" y="218.36" width="85" height="32" fill="#F9F6F0" fill-opacity="0.8" rx="2" stroke="#9CB0B8" stroke-width="0.5"/>
+  <text x="277.25" y="226.36" font-family="Optima, sans-serif" font-weight="bold" font-size="7" fill="#FDB813" text-anchor="middle">BARRIO 1</text>
+  <text x="277.25" y="236.36" font-family="Optima, sans-serif" font-weight="bold" font-size="9" fill="#1C1C1C" text-anchor="middle">St-Germain-</text>
+  <text x="277.25" y="247.36" font-family="Optima, sans-serif" font-weight="bold" font-size="9" fill="#1C1C1C" text-anchor="middle">l'Auxerrois</text>
+  <rect x="386.47" y="170.47" width="65" height="21" fill="#F9F6F0" fill-opacity="0.8" rx="2" stroke="#9CB0B8" stroke-width="0.5"/>
+  <text x="418.97" y="178.47" font-family="Optima, sans-serif" font-weight="bold" font-size="7" fill="#FDB813" text-anchor="middle">BARRIO 2</text>
+  <text x="418.97" y="188.47" font-family="Optima, sans-serif" font-weight="bold" font-size="9" fill="#1C1C1C" text-anchor="middle">Halles</text>
+  <rect x="286.45" y="136.27" width="65" height="32" fill="#F9F6F0" fill-opacity="0.8" rx="2" stroke="#9CB0B8" stroke-width="0.5"/>
+  <text x="318.95" y="144.27" font-family="Optima, sans-serif" font-weight="bold" font-size="7" fill="#FDB813" text-anchor="middle">BARRIO 3</text>
+  <text x="318.95" y="154.27" font-family="Optima, sans-serif" font-weight="bold" font-size="9" fill="#1C1C1C" text-anchor="middle">Palais-</text>
+  <text x="318.95" y="165.27" font-family="Optima, sans-serif" font-weight="bold" font-size="9" fill="#1C1C1C" text-anchor="middle">Royal</text>
+  <rect x="149.05" y="68.21" width="65" height="32" fill="#F9F6F0" fill-opacity="0.8" rx="2" stroke="#9CB0B8" stroke-width="0.5"/>
+  <text x="181.55" y="76.21" font-family="Optima, sans-serif" font-weight="bold" font-size="7" fill="#FDB813" text-anchor="middle">BARRIO 4</text>
+  <text x="181.55" y="86.21" font-family="Optima, sans-serif" font-weight="bold" font-size="9" fill="#1C1C1C" text-anchor="middle">Place-</text>
+  <text x="181.55" y="97.21" font-family="Optima, sans-serif" font-weight="bold" font-size="9" fill="#1C1C1C" text-anchor="middle">Vendôme</text>
+  <!-- Landmarks -->
+  <circle cx="298.17" cy="240.62" r="4.5" fill="#2B4C5E" stroke="#FDB813" stroke-width="1.5" />
+  <circle cx="298.17" cy="240.62" r="1.5" fill="#FFFFFF" />
+  <text x="298.17" y="252.62" font-family="Hoefler Text, Charter, Georgia, serif" font-style="italic" font-weight="bold" font-size="8.5" fill="#2B4C5E" text-anchor="middle">Museo del Louvre</text>
+  <circle cx="163.34" cy="176.70" r="4.5" fill="#2B4C5E" stroke="#FDB813" stroke-width="1.5" />
+  <circle cx="163.34" cy="176.70" r="1.5" fill="#FFFFFF" />
+  <text x="163.34" y="166.70" font-family="Hoefler Text, Charter, Georgia, serif" font-style="italic" font-weight="bold" font-size="8.5" fill="#2B4C5E" text-anchor="middle">Jardín de las Tullerías</text>
+  <circle cx="205.38" cy="88.54" r="4.5" fill="#2B4C5E" stroke="#FDB813" stroke-width="1.5" />
+  <circle cx="205.38" cy="88.54" r="1.5" fill="#FFFFFF" />
+  <text x="205.38" y="78.54" font-family="Hoefler Text, Charter, Georgia, serif" font-style="italic" font-weight="bold" font-size="8.5" fill="#2B4C5E" text-anchor="middle">Place Vendôme</text>
+  <circle cx="318.47" cy="165.68" r="4.5" fill="#2B4C5E" stroke="#FDB813" stroke-width="1.5" />
+  <circle cx="318.47" cy="165.68" r="1.5" fill="#FFFFFF" />
+  <text x="318.47" y="155.68" font-family="Hoefler Text, Charter, Georgia, serif" font-style="italic" font-weight="bold" font-size="8.5" fill="#2B4C5E" text-anchor="middle">Palais-Royal</text>
+  <circle cx="443.16" cy="198.74" r="4.5" fill="#2B4C5E" stroke="#FDB813" stroke-width="1.5" />
+  <circle cx="443.16" cy="198.74" r="1.5" fill="#FFFFFF" />
+  <text x="443.16" y="188.74" font-family="Hoefler Text, Charter, Georgia, serif" font-style="italic" font-weight="bold" font-size="8.5" fill="#2B4C5E" text-anchor="middle">Les Halles</text>
+  <circle cx="377.91" cy="297.92" r="4.5" fill="#2B4C5E" stroke="#FDB813" stroke-width="1.5" />
+  <circle cx="377.91" cy="297.92" r="1.5" fill="#FFFFFF" />
+  <text x="372.91" y="309.92" font-family="Hoefler Text, Charter, Georgia, serif" font-style="italic" font-weight="bold" font-size="8.5" fill="#2B4C5E" text-anchor="end">Pont Neuf</text>
+</svg>

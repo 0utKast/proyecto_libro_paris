@@ -1,0 +1,24 @@
+# Tareas: Capítulos de Distritos y Barrios
+
+- [x] Estructura de archivos y configuración general
+  - [x] Crear directorio `contenido/general/`
+  - [x] Hacer dinámico el pie de página en `templates/estilos.typ`
+  - [x] Integrar los nuevos archivos en `libro.typ` y `libro_demo.typ`
+- [x] Capítulo I: Los Distritos (3 páginas)
+  - [x] Maquetar Página 1 (Texto y marcadores de imagen/cita)
+  - [x] Maquetar Página 2 (Texto y marcadores de imagen/cita)
+  - [x] Maquetar Página 3 (Texto y marcadores de imagen/cita)
+  - [x] Integración y ajuste de imágenes del Capítulo de Distritos
+    - [x] Página 1: Mapa general de los distritos (romanos)
+    - [x] Página 2: Mapa de París Centro y foto de las Fachadas Medievales
+    - [x] Página 3: Grabado de Les Halles (Léon Lhermitte) y recreación de la Cour des Miracles
+- [x] Capítulo II: Los Barrios
+  - [x] Maquetar páginas explicativas de Barrios
+    - [x] Página 1 (Texto y marcadores de imagen/cita)
+    - [x] Página 2 (Texto y marcadores de imagen/cita)
+    - [x] Página 3 (Texto y marcadores de imagen/cita)
+  - [x] Integración y ajuste de imágenes del Capítulo de Barrios
+    - [x] Página 1: Plano de los 80 Quartiers de París
+    - [x] Página 2: Imagen de Montmartre y Chez Marianne en Le Marais
+    - [x] Página 3: Imagen de Place Vendôme y Sorbonne
+- [x] Verificación final y compilación
